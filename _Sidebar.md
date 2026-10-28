@@ -1,9 +1,9 @@
-# Home
-* How to install repository
-* How to remove repository
+# [Home](https://github.com/Dima7TW/rockchip-mpp-repository/wiki)
+* [How to install repository](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/How-to-install-this-repository%3F)
+* [How to remove repository](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/How-to-remove-repository%3F)
 # How to install programs
-* ffmpeg
-* mpv
-* celluloid
-* obs-studio
-* moonlight
+* [ffmpeg](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/ffmpeg)
+* [mpv](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/mpv)
+* [celluloid](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Celluloid)
+* [obs-studio](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/OBS%E2%80%90Studio)
+* [moonlight](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Moonlight)
