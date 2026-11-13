@@ -14,7 +14,7 @@ Then, install needed packages.
 ## Debian 13 Trixie 
 Run in terminal
 ```
-sudo apt update &&  sudoapt install -y curl gnupg
+sudo apt update &&  sudo apt install -y curl gnupg
 sudo curl http://113.30.189.125:7376/trixie-rkmpp/public.gpg | sudo gpg --yes --dearmor -o /usr/share/keyrings/trixie-rkmpp.gpg
 sudo echo "deb [arch=any signed-by=/usr/share/keyrings/trixie-rkmpp.gpg] http://113.30.189.125:7376/trixie-rkmpp/ stable main" > /etc/apt/sources.list.d/trixie-rkmpp.list
 sudo apt update
