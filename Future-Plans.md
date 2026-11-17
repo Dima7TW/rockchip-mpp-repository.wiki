@@ -7,6 +7,7 @@
 * vlc;
 * celluloid latest for noble (0.30);
 * chromium (132+);
+* obs 33.0.1 (add rkmpp to encoder list)
 
 ## Feature 2 (December 2026 - January 2027)
 * gstreamer (1.28, 1.24 already exists, may be add or upgrade);
