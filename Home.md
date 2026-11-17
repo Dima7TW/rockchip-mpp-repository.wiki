@@ -13,4 +13,4 @@ How to install programs:
 [Future plans](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Future-Plans)
 
 Tests
-* [ffmpeg]()
+* [ffmpeg](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/ffmpeg-test)
