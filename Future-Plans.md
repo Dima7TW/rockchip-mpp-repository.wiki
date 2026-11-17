@@ -10,7 +10,7 @@
 * obs 33.0.1 (add rkmpp to encoder list)
 
 ## Feature 2 (December 2026 - January 2027)
-* gstreamer (1.28, 1.24 already exists, may be add or upgrade);
+* gstreamer (1.28);
 * kodi (21+);
 
 ## Feature 3 (January - February 2027)
