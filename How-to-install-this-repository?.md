@@ -2,8 +2,8 @@
 Run in terminal
 ```
 sudo apt update && sudo apt install -y curl gnupg
-sudo curl http://113.30.189.125:7376/noble-rkmpp/public.gpg | sudo gpg --yes --dearmor -o /usr/share/keyrings/noble-rkmpp.gpg
-sudo echo "deb [arch=any signed-by=/usr/share/keyrings/noble-rkmpp.gpg] http://113.30.189.125:7376/noble-rkmpp/ stable main" > /etc/apt/sources.list.d/noble-rkmpp.list
+sudo curl http://techweb.kh.ua:7376/noble-rkmpp/public.gpg | sudo gpg --yes --dearmor -o /usr/share/keyrings/noble-rkmpp.gpg
+sudo echo "deb [arch=any signed-by=/usr/share/keyrings/noble-rkmpp.gpg] http://techweb.kh.ua:7376/noble-rkmpp/ stable main" > /etc/apt/sources.list.d/noble-rkmpp.list
 sudo apt update
 ```
 It is recommended to install these packages:
@@ -15,8 +15,8 @@ Then, install needed packages.
 Run in terminal
 ```
 sudo apt update &&  sudo apt install -y curl gnupg
-sudo curl http://113.30.189.125:7376/trixie-rkmpp/public.gpg | sudo gpg --yes --dearmor -o /usr/share/keyrings/trixie-rkmpp.gpg
-sudo echo "deb [arch=any signed-by=/usr/share/keyrings/trixie-rkmpp.gpg] http://113.30.189.125:7376/trixie-rkmpp/ stable main" > /etc/apt/sources.list.d/trixie-rkmpp.list
+sudo curl http://techweb.kh.ua:7376/trixie-rkmpp/public.gpg | sudo gpg --yes --dearmor -o /usr/share/keyrings/trixie-rkmpp.gpg
+sudo echo "deb [arch=any signed-by=/usr/share/keyrings/trixie-rkmpp.gpg] http://techweb.kh.ua:7376/trixie-rkmpp/ stable main" > /etc/apt/sources.list.d/trixie-rkmpp.list
 sudo apt update
 ```
 It is recommended to install these packages:
