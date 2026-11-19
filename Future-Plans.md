@@ -4,7 +4,7 @@
 ## Feature pack 1 (November - December 2026)
 * add support vulkan api for ffmpeg (ubuntu noble 24.04 LTS);
 * add support libplacebo in ffmpeg for trixie and noble;
-* v4l2 for firefox;
+* va-api for firefox;
 * vlc;
 * celluloid latest for noble (0.30);
 * chromium (132+);
