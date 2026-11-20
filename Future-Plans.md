@@ -6,7 +6,7 @@
 * add support libplacebo in ffmpeg for trixie and noble;
 * va-api for firefox;
 * vlc;
-* celluloid latest for noble (0.30);
+* celluloid latest for noble and trixie (0.30);
 * chromium (132+);
 * obs 33.0.1 (add rkmpp to encoder list)
 
