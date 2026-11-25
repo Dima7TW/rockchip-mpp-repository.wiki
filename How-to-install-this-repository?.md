@@ -1,3 +1,6 @@
+> [!WARNING]
+> Needed Rockchip BSP kernel 5.10/6.1/6.12(in future) for work
+
 ## Ubuntu Noble 24.04 LTS
 Run in terminal
 ```
