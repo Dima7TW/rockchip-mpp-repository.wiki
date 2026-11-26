@@ -1,7 +1,7 @@
 ## Release (13 November 2026)
 * add repo for Debian 13 Trixie;
 
-## Feature pack 1 (December 2026)
+## Feature pack 1 (1-4 December 2026)
 * add support vulkan api for ffmpeg (ubuntu noble 24.04 LTS);
 * add support libplacebo in ffmpeg for trixie and noble;
 * va-api for firefox;
