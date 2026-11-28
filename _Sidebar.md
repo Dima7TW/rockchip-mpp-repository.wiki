@@ -1,7 +1,7 @@
 # [Home](https://github.com/Dima7TW/rockchip-mpp-repository/wiki)
 * [How to install repository](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/How-to-install-this-repository%3F)
 * [How to remove repository](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/How-to-remove-repository%3F)
-# How to install programs
+# How to install and use programs from repo
 * [ffmpeg](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/ffmpeg)
 * [mpv](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/mpv)
 * [celluloid](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Celluloid)
