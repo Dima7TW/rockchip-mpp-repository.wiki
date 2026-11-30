@@ -9,7 +9,7 @@
 * chromium (vaapi);
 * add rkmpp to encoder list in OBS-Studio;
 
-## Feature pack 2 (December 2026 - January 2027)
+## Feature pack 2 (December 2026)
 * gstreamer (1.28);
 * kodi (21+);
 * chromium (v4l2 request);
