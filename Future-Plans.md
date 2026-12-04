@@ -12,10 +12,10 @@
 ## Feature pack 2 (December 2026)
 * gstreamer (1.28);
 * kodi (21+);
-* chromium (v4l2 request);
 
 ## Feature pack 3 (January - February 2027)
 * add support Ubuntu 26.04 LTS Resolute;
 
 ## Feature pack 4 (After February 2027)
 * may be, add 32-bit ARM support (armhf/armv7). **It's needed?**.
+* chromium (v4l2 request);
