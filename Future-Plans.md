@@ -1,13 +1,16 @@
 ## Release (13 November 2026)
 * add repo for Debian 13 Trixie;
 
-## Feature pack 1 (1-11 December 2026)
+## Feature pack 1 (9-11 December 2026)
 * add support vulkan api for ffmpeg (ubuntu noble 24.04 LTS);
 * add support libplacebo in ffmpeg for trixie and noble;
 * va-api for firefox;
 * vlc;
 * chromium (vaapi);
+
+## Feature pack 1.5 (14-18 December 2026)
 * add rkmpp to encoder list in OBS-Studio;
+* fix few bugs with dev packages;
 
 ## Feature pack 2 (December 2026)
 * gstreamer (1.28);
