@@ -12,7 +12,7 @@
 * add rkmpp to encoder list in OBS-Studio;
 * fix few bugs with dev packages;
 
-## Feature pack 2 (December 2026)
+## Feature pack 2 (December 2026 - January 2027)
 * gstreamer (1.28);
 * kodi (21+);
 
