@@ -1,4 +1,4 @@
 Install VLC (full) with cli:
 ```
-sudo apt insatll vlc -y
+sudo apt install vlc -y
 ```
