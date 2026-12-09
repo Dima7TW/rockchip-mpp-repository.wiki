@@ -8,7 +8,7 @@
 * vlc;
 * add rkmpp to encoder list in OBS-Studio;
 
-## Feature pack 1.5 (14-18 December 2026)
+## Feature pack 1.5 (9-18 December 2026)
 * fix bugs with v4l2 plugins (incorrect file location)
 * fix few bugs with dev packages;
 
