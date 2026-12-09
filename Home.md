@@ -11,6 +11,7 @@ How to install and use programs from repo:
 * [obs-studio](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/OBS%E2%80%90Studio)
 * [moonlight](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Moonlight)
 * [vlc](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/VLC)
+* [rockchip-vaapi](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Rockchip-VA%E2%80%90API)
 
 [Future plans](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Future-Plans)
 
