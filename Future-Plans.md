@@ -8,11 +8,11 @@
 * vlc;
 * add rkmpp to encoder list in OBS-Studio;
 
-## Feature pack 1.5 (9-22 December 2026)
+## Feature pack 1.5 (9-23 December 2026)
 * fix bugs with v4l2 plugins (incorrect file location);
 * fix few bugs with dev packages;
 
-## Feature pack 2 (January 2027)
+## Feature pack 2 (January - February 2027)
 * gstreamer (1.28);
 * kodi (21+);
 
